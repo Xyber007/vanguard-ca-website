@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Outer diamond border (structure/trust) -->
+  <path d="M50 12L85 47V53L50 88L15 53V47L50 12Z" stroke="#c5a880" stroke-width="4" stroke-linejoin="round" />
+  <!-- Inner geometric V & A intersection representing Vanguard Advisors -->
+  <path d="M35 40L50 68L65 40" stroke="#c5a880" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M50 28V68" stroke="#c5a880" stroke-width="4" stroke-linecap="round" />
+  <circle cx="50" cy="76" r="3.5" fill="#c5a880" />
+</svg>
